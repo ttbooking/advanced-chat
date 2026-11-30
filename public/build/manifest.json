@@ -1,20 +1,16 @@
 {
-  "_advanced-chat-DgADDuYZ.js": {
-    "file": "assets/advanced-chat-DgADDuYZ.js",
+  "_advanced-chat-CwiYARug.js": {
+    "file": "assets/advanced-chat-CwiYARug.js",
     "name": "advanced-chat"
   },
-  "_vuetify-DiC1vpOU.css": {
-    "file": "assets/vuetify-DiC1vpOU.css",
-    "src": "_vuetify-DiC1vpOU.css"
-  },
-  "_vuetify-Ds-lkKAY.js": {
-    "file": "assets/vuetify-Ds-lkKAY.js",
+  "_vuetify-BWMFyooZ.js": {
+    "file": "assets/vuetify-BWMFyooZ.js",
     "name": "vuetify",
     "imports": [
-      "_advanced-chat-DgADDuYZ.js"
+      "_advanced-chat-CwiYARug.js"
     ],
     "css": [
-      "assets/vuetify-DiC1vpOU.css"
+      "assets/vuetify-n9KWS2aS.css"
     ],
     "assets": [
       "assets/materialdesignicons-webfont-CSr8KVlo.eot",
@@ -22,6 +18,10 @@
       "assets/materialdesignicons-webfont-PXm3-2wK.woff",
       "assets/materialdesignicons-webfont-B7mPwVP_.ttf"
     ]
+  },
+  "_vuetify-n9KWS2aS.css": {
+    "file": "assets/vuetify-n9KWS2aS.css",
+    "src": "_vuetify-n9KWS2aS.css"
   },
   "node_modules/.pnpm/@mdi+font@7.4.47/node_modules/@mdi/font/fonts/materialdesignicons-webfont.eot": {
     "file": "assets/materialdesignicons-webfont-CSr8KVlo.eot",
@@ -44,21 +44,21 @@
     "src": "resources/images/favicon.svg"
   },
   "resources/js/app.ts": {
-    "file": "assets/app-x0jJYsKK.js",
+    "file": "assets/app-C3IBDAdu.js",
     "name": "app",
     "src": "resources/js/app.ts",
     "isEntry": true,
     "imports": [
-      "_vuetify-Ds-lkKAY.js"
+      "_vuetify-BWMFyooZ.js"
     ]
   },
   "resources/js/win.ts": {
-    "file": "assets/win-CI3aSrYU.js",
+    "file": "assets/win-C5wKAUFh.js",
     "name": "win",
     "src": "resources/js/win.ts",
     "isEntry": true,
     "imports": [
-      "_vuetify-Ds-lkKAY.js"
+      "_vuetify-BWMFyooZ.js"
     ],
     "assets": [
       "assets/favicon-DXKRda58.svg"
