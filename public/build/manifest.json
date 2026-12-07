@@ -3,8 +3,8 @@
     "file": "assets/advanced-chat-CwiYARug.js",
     "name": "advanced-chat"
   },
-  "_vuetify-BWMFyooZ.js": {
-    "file": "assets/vuetify-BWMFyooZ.js",
+  "_vuetify-CHNBscuS.js": {
+    "file": "assets/vuetify-CHNBscuS.js",
     "name": "vuetify",
     "imports": [
       "_advanced-chat-CwiYARug.js"
@@ -44,21 +44,21 @@
     "src": "resources/images/favicon.svg"
   },
   "resources/js/app.ts": {
-    "file": "assets/app-C3IBDAdu.js",
+    "file": "assets/app-CQY10oKt.js",
     "name": "app",
     "src": "resources/js/app.ts",
     "isEntry": true,
     "imports": [
-      "_vuetify-BWMFyooZ.js"
+      "_vuetify-CHNBscuS.js"
     ]
   },
   "resources/js/win.ts": {
-    "file": "assets/win-C5wKAUFh.js",
+    "file": "assets/win-CRSvsrOA.js",
     "name": "win",
     "src": "resources/js/win.ts",
     "isEntry": true,
     "imports": [
-      "_vuetify-BWMFyooZ.js"
+      "_vuetify-CHNBscuS.js"
     ],
     "assets": [
       "assets/favicon-DXKRda58.svg"
