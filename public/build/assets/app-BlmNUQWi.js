@@ -1,0 +1,2 @@
+import{a,c,d as e,h as s,i,n,o,r,t,v as l}from"./vuetify-VrdUtM_8.js";c(o(s({__name:`App`,setup(c,{expose:e}){e();let s={AdvancedChat:a};return Object.defineProperty(s,"__isScriptSetup",{enumerable:!1,value:!0}),s}}),[[`render`,function(a,c,s,i,n,o){return l(),e(i.AdvancedChat,{"room-id":a.$env.roomId,height:960},null,8,[`room-id`])}],[`__file`,`App.vue`]])).use(i).use(r).use(n).use(t).mount(`#standalone-chat`);
+//# sourceMappingURL=app-BlmNUQWi.js.map

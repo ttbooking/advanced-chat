@@ -1,20 +1,20 @@
 {
-  "_advanced-chat-BnWqOTfC.js": {
-    "file": "assets/advanced-chat-BnWqOTfC.js",
+  "_advanced-chat-H8_Rj5-a.js": {
+    "file": "assets/advanced-chat-H8_Rj5-a.js",
     "name": "advanced-chat"
   },
-  "_vuetify-BlNnXTKs.css": {
-    "file": "assets/vuetify-BlNnXTKs.css",
-    "src": "_vuetify-BlNnXTKs.css"
+  "_vuetify-Cu2nlMuc.css": {
+    "file": "assets/vuetify-Cu2nlMuc.css",
+    "src": "_vuetify-Cu2nlMuc.css"
   },
-  "_vuetify-BoZvr6CO.js": {
-    "file": "assets/vuetify-BoZvr6CO.js",
+  "_vuetify-VrdUtM_8.js": {
+    "file": "assets/vuetify-VrdUtM_8.js",
     "name": "vuetify",
     "imports": [
-      "_advanced-chat-BnWqOTfC.js"
+      "_advanced-chat-H8_Rj5-a.js"
     ],
     "css": [
-      "assets/vuetify-BlNnXTKs.css"
+      "assets/vuetify-Cu2nlMuc.css"
     ],
     "assets": [
       "assets/materialdesignicons-webfont-CSr8KVlo.eot",
@@ -44,21 +44,21 @@
     "src": "resources/images/favicon.svg"
   },
   "resources/js/app.ts": {
-    "file": "assets/app-BPfR9wwG.js",
+    "file": "assets/app-BlmNUQWi.js",
     "name": "app",
     "src": "resources/js/app.ts",
     "isEntry": true,
     "imports": [
-      "_vuetify-BoZvr6CO.js"
+      "_vuetify-VrdUtM_8.js"
     ]
   },
   "resources/js/win.ts": {
-    "file": "assets/win-Cb_2R4C8.js",
+    "file": "assets/win-CEQ0Bp2B.js",
     "name": "win",
     "src": "resources/js/win.ts",
     "isEntry": true,
     "imports": [
-      "_vuetify-BoZvr6CO.js"
+      "_vuetify-VrdUtM_8.js"
     ],
     "assets": [
       "assets/favicon-DXKRda58.svg"
